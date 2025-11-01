@@ -1,12 +1,12 @@
 {
   "id": "lwalks-vtm-disciplines-compendium",
   "title": "L_Walk's VtM Disciplines Compendium",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "manifest": "https://github.com/L-Walk/L_Walk-VtM-Disciplines-Compendium/releases/latest/download/module.json",
   "download": "https://github.com/L-Walk/L_Walk-VtM-Disciplines-Compendium/releases/download/1.0.0/module.zip",
   "compatibility": {
-    "minimum": "12",
-    "verified": "12"
+    "minimum": "13",
+    "verified": "13"
   },
   "description": "Compendium of all Vampire Disciplines for use with Vielza's WoD5e System.",
   "authors": [

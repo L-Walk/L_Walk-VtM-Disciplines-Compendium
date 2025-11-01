@@ -1,7 +1,5 @@
-2025/10/28-18:02:07.435 5ca8 Recovering log #5
-2025/10/28-18:02:07.439 5ca8 Delete type=0 #5
-2025/10/28-18:02:07.439 5ca8 Delete type=3 #4
-2025/10/28-22:22:56.229 ac68 Level-0 table #9: started
-2025/10/28-22:22:56.235 ac68 Level-0 table #9: 488201 bytes OK
-2025/10/28-22:22:56.237 ac68 Delete type=0 #7
-2025/10/28-22:22:56.248 ac68 Manual compaction at level-0 from '!folders!0JZyRyFzXxAqA2Jc' @ 72057594037927935 : 1 .. '!items!zq6fT83X30NaeKU2' @ 0 : 0; will stop at (end)
+2025/10/29-19:25:27.630 4168 Recovering log #16
+2025/10/29-19:25:27.633 4168 Level-0 table #18: started
+2025/10/29-19:25:27.655 4168 Level-0 table #18: 325107 bytes OK
+2025/10/29-19:25:27.661 4168 Delete type=0 #16
+2025/10/29-19:25:27.661 4168 Delete type=3 #15
